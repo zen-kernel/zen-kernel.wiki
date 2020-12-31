@@ -3,9 +3,9 @@
 Zen Kernel is a fork of Linux that applies out-of-tree features, early backports, and fixes, that impact desktop usage of Linux.  Many of the features that change system behavior are hidden behind **CONFIG_ZEN_INTERACTIVE**, while many others are always available or configurable (such as **CONFIG_MUQSS**), for custom builds and distributions of Zen Kernel.
 
 Below is a general guide to branches that are merged to master:
-* Major kernel out-of-tree features get their own branch.
-* Small and/or trivial enhancements are added to X.Y/zen-sauce.
-* Bug fixes that apply to both [Arch's kernel](https://archlinux.org/packages/core/x86_64/linux/) and Zen Kernel go in X.Y/fixes.
+* Major kernel out-of-tree features get their own branch
+* Small and/or trivial enhancements are added to X.Y/zen-sauce
+* Bug fixes that apply to both [Arch's kernel](https://archlinux.org/packages/core/x86_64/linux/) and Zen Kernel go in X.Y/fixes
 * Stable updates from Greg Kroah-Hartman go in X.Y/upstream-updates
 
 # Who maintains it?
