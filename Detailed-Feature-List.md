@@ -39,7 +39,7 @@ MuQSS is not enabled by default. Can be enabled with CONFIG_SCHED_MUQSS variable
 
 - [z3fold](https://www.kernel.org/doc/html/latest/vm/z3fold.html) is now default compression allocator with stronger compression. [4eab5c9ea4fd3e6595b664a429869f4611fad7d4](https://github.com/zen-kernel/zen-kernel/commit/4eab5c9ea4fd3e6595b664a429869f4611fad7d4)
 
-- [Transparent Huge Page](https://www.kernel.org/doc/html/latest/admin-guide/mm/transhuge.html#global-thp-controls) defragmentation strategy to defer+madwise. [11c4c38b31dce0ff44972f495da537b3fbb0945f](https://github.com/zen-kernel/zen-kernel/commit/11c4c38b31dce0ff44972f495da537b3fbb0945f)
+- [Transparent Huge Page](https://www.kernel.org/doc/html/latest/admin-guide/mm/transhuge.html#global-thp-controls) defragmentation strategy to defer+madvise. [11c4c38b31dce0ff44972f495da537b3fbb0945f](https://github.com/zen-kernel/zen-kernel/commit/11c4c38b31dce0ff44972f495da537b3fbb0945f)
 
 - Unevictable memory not allowed to be compacted. [394ae0c10f1a73cc0b9a738e5e4c070076cc7727](https://github.com/zen-kernel/zen-kernel/commit/394ae0c10f1a73cc0b9a738e5e4c070076cc7727)
 
