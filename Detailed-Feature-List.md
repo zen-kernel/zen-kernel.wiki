@@ -63,5 +63,3 @@ MuQSS is not enabled by default. Can be enabled with CONFIG_SCHED_MUQSS variable
 - Allowed O3 level of optimizations outside of [ARC](https://en.wikipedia.org/wiki/ARC_(processor)) architecture. [8e4c45742cfca87c0cc44e7969ab8826be9139be](https://github.com/zen-kernel/zen-kernel/commit/8e4c45742cfca87c0cc44e7969ab8826be9139be)
 
 - Added ZEN_INTERACTIVE compile variable that enables the latency improvements. [827501ad72d510cb15ca96495b2233606b739f5e](https://github.com/zen-kernel/zen-kernel/commit/827501ad72d510cb15ca96495b2233606b739f5e)
-
-## Uncategorized
